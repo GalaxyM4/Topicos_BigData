@@ -1,5 +1,5 @@
 # hola 🦉
-Holaaaaa 
+Holaaaaa pez
 
 # Repositorio del Curso Tópicos Especiales en BI
 ## Tecnologías a usar
